@@ -1,0 +1,169 @@
+[Bootstrap]
+SetupTitle=Install
+SetupText=Copying Files, please stand by.
+CabFile=Sultana Group.exe2025.CAB
+Spawn=Setup1.exe
+Uninstal=st6unst.exe
+TmpDir=msftqws.pdw
+
+[Bootstrap Files]
+File1=@VB6STKIT.DLL,$(WinSysPathSysFile),,,6/18/98 12:00:00 AM,102912,6.0.81.69
+File2=@COMCAT.DLL,$(WinSysPathSysFile),$(DLLSelfRegister),,5/31/98 12:00:00 AM,22288,4.71.1460.1
+File3=@olepro32.dll,$(WinSysPathSysFile),$(DLLSelfRegister),,11/21/10 1:29:10 AM,90112,6.1.7601.17514
+File4=@MSVCRT40.DLL,$(WinSysPathSysFile),,,5/31/98 12:00:00 AM,326656,4.21.0.0
+File5=@stdole2.tlb,$(WinSysPathSysFile),$(TLBRegister),,7/14/09 3:43:53 AM,16896,6.1.7600.16385
+File6=@asycfilt.dll,$(WinSysPathSysFile),,,11/21/10 1:29:06 AM,67584,6.1.7601.17514
+File7=@oleaut32.dll,$(WinSysPathSysFile),$(DLLSelfRegister),,11/21/10 1:29:08 AM,571904,6.1.7601.17514
+File8=@msvbvm60.dll,$(WinSysPathSysFile),$(DLLSelfRegister),,7/14/09 5:15:50 AM,1386496,6.0.98.15
+
+[IconGroups]
+Group0=«·„Õ«”»
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[«·„Õ«”»]
+Icon1=""accounting and sales system.exe""
+Title1=«·„Õ«”»
+StartIn1=$(AppPath)
+
+[Setup]
+Title=Sultana Group2025
+DefaultDir=$(ProgramFiles)\  »«»Ì œ—Ì„ «·„Õ«”»
+AppExe=Sultana Group.exe2025.exe
+AppToUninstall=Sultana Group.exe2025.exe
+
+[Setup1 Files]
+File1=@0.REG,$(AppPath),0.REG,,3/23/24 3:08:54 AM,162,0.0.0.0
+File2=@Report12.rpt,$(AppPath),,$(Shared),1/30/24 11:14:57 PM,14848,0.0.0.0
+File3=@Report13.rpt,$(AppPath),,$(Shared),2/12/24 12:29:43 AM,168448,0.0.0.0
+File4=@Report11.rpt,$(AppPath),,$(Shared),2/7/24 8:08:37 AM,147968,0.0.0.0
+File5=@mkazina.frm,$(AppPath),,$(Shared),1/5/24 6:34:45 AM,182197,0.0.0.0
+File6=@Data.mdb,$(AppPath),,$(Shared),3/21/24 3:39:19 PM,19415040,0.0.0.0
+File7=@MDAC_TYP.EXE,$(AppPath),,$(Shared),6/26/98 12:00:00 AM,8127280,4.71.1015.0
+File8=@RDOCURS.DLL,$(WinSysPath),,$(Shared),4/3/00 5:52:54 PM,151552,6.0.88.4
+File9=@MSRDO20.DLL,$(WinSysPath),$(DLLSelfRegister),$(Shared),5/11/00 1:06:20 PM,397312,6.0.88.62
+File10=@MSPDOX35.DLL,$(WinSysPathSysFile),$(DLLSelfRegister),,4/24/98 12:00:00 AM,250128,3.51.623.0
+File11=@MSLTUS35.DLL,$(WinSysPathSysFile),$(DLLSelfRegister),,4/24/98 12:00:00 AM,166160,3.51.623.0
+File12=@MSTEXT35.DLL,$(WinSysPathSysFile),$(DLLSelfRegister),,4/24/98 12:00:00 AM,165648,3.51.623.0
+File13=@MSEXCH35.DLL,$(WinSysPath),$(DLLSelfRegister),$(Shared),4/24/98 12:00:00 AM,330000,3.51.623.0
+File14=@MSEXCL35.DLL,$(WinSysPathSysFile),$(DLLSelfRegister),,4/24/98 12:00:00 AM,250128,3.51.623.2
+File15=@MSXBSE35.DLL,$(WinSysPathSysFile),$(DLLSelfRegister),,4/24/98 12:00:00 AM,287504,3.51.623.0
+File16=@Codejock.DockingPane.v12.1.1.ocx,$(WinSysPath),$(DLLSelfRegister),$(Shared),11/28/08 12:32:28 PM,841648,12.1.1.0
+File17=@Codejock.Markup.v12.1.1.ocx,$(WinSysPath),$(DLLSelfRegister),$(Shared),11/28/08 12:32:30 PM,726960,12.1.1.0
+File18=@Codejock.ReportControl.v12.1.1.ocx,$(WinSysPath),$(DLLSelfRegister),$(Shared),11/28/08 12:32:34 PM,1173424,12.1.1.0
+File19=@Codejock.SkinFramework.v12.1.1.ocx,$(WinSysPath),$(DLLSelfRegister),$(Shared),11/28/08 12:32:36 PM,559024,12.1.1.0
+File20=@Codejock.TaskPanel.v12.1.1.ocx,$(WinSysPath),$(DLLSelfRegister),$(Shared),11/28/08 12:32:38 PM,866224,12.1.1.0
+File21=@MSCHRT20.OCX,$(WinSysPath),$(DLLSelfRegister),$(Shared),6/26/98 12:00:00 AM,1008432,6.0.81.77
+File22=@Codejock.ShortcutBar.v12.1.1.ocx,$(WinSysPath),$(DLLSelfRegister),$(Shared),11/28/08 12:32:34 PM,460720,12.1.1.0
+File23=@DBLIST32.OCX,$(WinSysPath),$(DLLSelfRegister),$(Shared),12/20/87 1:00:00 AM,218776,6.1.98.39
+File24=@DBGRID32.OCX,$(WinSysPath),$(DLLSelfRegister),$(Shared),6/24/98 12:00:00 AM,525352,5.1.81.4
+File25=@PICCLP32.OCX,$(WinSysPath),$(DLLSelfRegister),$(Shared),12/20/87 1:00:00 AM,104088,6.1.98.39
+File26=@COMDLG32.OCX,$(WinSysPath),$(DLLSelfRegister),$(Shared),3/9/04 5:45:36 PM,152848,6.1.97.82
+File27=@Codejock.Controls.v12.1.1.ocx,$(WinSysPath),$(DLLSelfRegister),$(Shared),11/28/08 12:32:28 PM,1779632,12.1.1.0
+File28=@FlexCell.ocx,$(WinSysPath),$(DLLSelfRegister),$(Shared),11/16/06 9:44:30 PM,2064384,5.5.0.0
+File29=@osenxpsuite2005.ocx,$(WinSysPath),$(DLLSelfRegister),$(Shared),2/7/17 2:48:34 PM,1458176,9.5.0.5
+File30=@MSMASK32.OCX,$(WinSysPath),$(DLLSelfRegister),$(Shared),6/24/98 12:00:00 AM,166200,6.0.81.69
+File31=@TABCTL32.OCX,$(WinSysPath),$(DLLSelfRegister),$(Shared),12/20/87 1:00:00 AM,222360,6.1.98.39
+File32=@MSSTDFMT.DLL,$(WinSysPath),$(DLLSelfRegister),$(Shared),5/23/00 9:45:58 PM,118784,6.0.84.50
+File33=@MSDATGRD.OCX,$(WinSysPath),$(DLLSelfRegister),$(Shared),6/24/98 12:00:00 AM,260920,6.0.81.69
+File34=@MSFLXGRD.OCX,$(WinSysPath),$(DLLSelfRegister),$(Shared),12/20/87 1:00:00 AM,259736,6.1.98.39
+File35=@MSADODC.OCX,$(WinSysPath),$(DLLSelfRegister),$(Shared),6/24/98 12:00:00 AM,118064,6.0.81.71
+File36=@MSCOMCTL.OCX,$(WinSysPath),$(DLLSelfRegister),$(Shared),4/16/18 5:09:26 AM,1070232,6.1.98.46
+File37=@MSCOMCT2.OCX,$(WinSysPath),$(DLLSelfRegister),$(Shared),12/20/87 1:00:00 AM,660120,6.1.98.39
+File38=@MSHFLXGD.OCX,$(WinSysPath),$(DLLSelfRegister),$(Shared),12/20/87 1:00:00 AM,444328,6.1.98.39
+File39=@EnterpriseControls.dll,$(AppPath),,$(Shared),12/10/03 3:05:18 AM,667743,10.0.0.388
+File40=@RepositoryExplorer.dll,$(WinSysPath),$(DLLSelfRegister),$(Shared),12/10/03 1:33:38 AM,330240,10.0.0.533
+File41=@MSDERUN.DLL,$(CommonFiles)\designer,$(DLLSelfRegister),$(Shared),6/9/98 12:00:00 AM,137216,6.0.0.3005
+File42=@MSBIND.DLL,$(WinSysPath),$(DLLSelfRegister),$(Shared),6/18/98 12:00:00 AM,77824,6.0.81.69
+File43=@CDFlexGrid.dll,$(WinSysPath),$(DLLSelfRegister),$(Shared),12/5/03 4:30:20 AM,208896,10.0.0.13630
+File44=@crdeploy.reg,$(AppPath),,$(Shared),5/21/03 12:36:18 PM,162,0.0.0.0
+File45=@keycode.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,$(dllSelfRegister),$(Shared),12/9/03 11:59:38 PM,282694,10.0.0.363
+File46=@u2ddisk.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:25:04 AM,49152,10.0.0.554
+File47=@u2ftext.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:26:46 AM,163840,10.0.0.584
+File48=@u2fcr.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:24:46 AM,77824,10.0.0.552
+File49=@crtslv.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,$(dllSelfRegister),$(Shared),12/9/03 11:07:32 PM,78922,10.0.0.533
+File50=@ExportModeller.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,$(dllSelfRegister),$(Shared),12/10/03 1:19:58 AM,499809,10.0.0.579
+File51=@crxf_xls.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:21:02 AM,475227,10.0.0.724
+File52=@crxf_wordw.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:23:42 AM,176210,10.0.0.600
+File53=@crxf_rtf.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:23:30 AM,176208,10.0.0.600
+File54=@crxf_pdf.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:23:18 AM,417872,10.0.0.594
+File55=@sacommoncontrols.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,$(DLLSelfRegister),$(Shared),12/10/03 1:39:14 AM,797281,10.0.0.533
+File56=@filedialog.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,$(DLLSelfRegister),$(Shared),12/10/03 1:37:50 AM,920142,10.0.0.533
+File57=@crdb_dictionary.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),10/7/03 6:29:44 PM,1474651,10.0.0.88
+File58=@p2ixbse.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/9/03 11:32:04 PM,270336,10.0.0.3
+File59=@CRAnalyzer.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,$(DLLSelfRegister),$(Shared),12/10/03 1:29:02 AM,180224,10.0.0.533
+File60=@sscdlg.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 12:22:20 AM,2396160,10.0.0.6
+File61=@sscsdk80.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 12:23:00 AM,1249280,10.0.0.6
+File62=@exlate32.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/9/03 10:57:50 PM,696386,10.0.0.533
+File63=@querybuilder.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/9/03 11:26:18 PM,163911,10.0.0.617
+File64=@crdb_odbc.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/9/03 11:29:30 PM,391234,10.0.0.733
+File65=@crdb_dao.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/9/03 11:28:40 PM,200768,10.0.0.604
+File66=@crdb_ado.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/9/03 11:26:48 PM,401472,10.0.0.645
+File67=@crqe.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,$(dllSelfRegister),$(Shared),12/13/03 12:05:52 AM,2031685,10.0.0.861
+File68=@Implode.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),1/6/03 9:20:14 AM,18944,1.0.0.1
+File69=@u25samp1.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:48:12 AM,28741,10.0.0.22
+File70=@u25dts.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:47:08 AM,28737,10.0.0.14
+File71=@u252000.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:47:30 AM,28745,10.0.0.12
+File72=@u2lfinra.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:48:04 AM,102469,10.0.0.9
+File73=@u2lexch.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:47:56 AM,32833,10.0.0.21
+File74=@u2ldts.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:47:48 AM,28737,10.0.0.12
+File75=@u2lcom.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:47:22 AM,49217,10.0.0.21
+File76=@u2l2000.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:47:40 AM,28745,10.0.0.14
+File77=@ufmanager.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/10/03 1:48:52 AM,438354,10.0.0.30
+File78=@crtowords_en.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,,$(Shared),12/9/03 11:12:56 PM,24576,10.0.0.16
+File79=@msvcrt.dll,$(WinSysPath),,$(Shared),7/14/09 5:15:50 AM,690688,7.0.7600.16385
+File80=@craxddrt.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,$(DLLSelfRegister),$(Shared),12/10/03 12:41:50 AM,11989074,10.0.0.533
+File81=@craxdrt.dll,$(WinSysPath),$(DLLSelfRegister),$(Shared),3/12/10 4:01:38 AM,7692369,10.0.0.533
+File82=@crviewer.dll,$(CommonFiles)\Crystal Decisions\2.5\bin,$(DLLSelfRegister),$(Shared),12/10/03 1:41:46 AM,799944,10.0.0.533
+File83=@MSDBRPTR.DLL,$(WinSysPath),$(DLLSelfRegister),$(Shared),6/18/98 12:00:00 AM,299008,6.0.81.69
+File84=@MSACC.OLB,$(WinSysPath),,$(Shared),2/9/01 9:01:06 AM,431520,10.0.2607.0
+File85=@msado28.tlb,$(WinSysPath),,$(Shared),11/21/10 1:29:07 AM,98304,6.1.7601.17514
+File86=@VB5DB.DLL,$(WinSysPath),,$(Shared),6/18/98 12:00:00 AM,89360,6.0.81.69
+File87=@MSREPL35.DLL,$(WinSysPathSysFile),,,4/24/98 12:00:00 AM,407312,3.51.623.0
+File88=@MSRD2X35.DLL,$(WinSysPathSysFile),$(DLLSelfRegister),,4/24/98 12:00:00 AM,252176,3.51.623.0
+File89=@expsrv.dll,$(WinSysPathSysFile),,,7/14/09 5:15:20 AM,380957,6.0.72.9589
+File90=@vbajet32.dll,$(WinSysPathSysFile),,,7/14/09 5:16:17 AM,30749,6.0.1.9431
+File91=@MSJINT35.DLL,$(WinSysPathSysFile),,,4/24/98 12:00:00 AM,123664,3.51.623.0
+File92=@MSJTER35.DLL,$(WinSysPathSysFile),,,4/24/98 12:00:00 AM,24848,3.51.623.0
+File93=@MSJET35.DLL,$(WinSysPathSysFile),$(DLLSelfRegister),,4/24/98 12:00:00 AM,1045776,3.51.623.4
+File94=@DAO350.DLL,$(MSDAOPath),$(DLLSelfRegister),$(Shared),4/27/98 12:00:00 AM,570128,3.51.1608.0
+File95=@Sultana Group.exe2025.exe,$(AppPath),,$(Shared),3/23/24 3:05:35 AM,28979200,1.1.0.7
+
+; The following lines may be deleted in order to obtain extra 
+; space for customizing this file on a full installation diskette.
+; 
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+; XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
